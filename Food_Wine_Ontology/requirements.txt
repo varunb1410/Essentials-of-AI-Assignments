@@ -1,0 +1,6 @@
+ipykernel
+rdflib
+numpy
+pandas
+matplotlib
+networkx
